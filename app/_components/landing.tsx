@@ -9,6 +9,7 @@ import { BenefitsSection, Eyebrow, JsonLd, SectionTitle, SiteFooter, SiteHeader,
 import { StickyCta } from './sticky-cta';
 import { Ticker } from './ticker';
 import {
+    DRESS_FITTING,
     faqs,
     GIFT_TIERS,
     HALL_BENEFITS,
@@ -171,6 +172,60 @@ export async function Landing() {
                     </section>
 
                     <WhySection />
+
+                    {/* Dress fitting: one panel like the visit gift, with the dress photos. */}
+                    <section id="dress" className="mx-auto max-w-[1200px] px-6 py-24">
+                        <div className="flex flex-col gap-10 border border-line bg-paper p-[clamp(24px,5vw,56px)] md:gap-12">
+                            <div className="grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:gap-12">
+                                <div className="flex flex-col gap-4">
+                                    <Eyebrow>DRESS FITTING</Eyebrow>
+                                    <SectionTitle>드레스 무료 피팅권</SectionTitle>
+                                    <p className="m-0 text-[15px] leading-[1.7] break-keep text-muted">{DRESS_FITTING.lead}</p>
+                                    <ul className="m-0 flex list-none flex-col gap-2.5 p-0 text-[15px] text-body">
+                                        {DRESS_FITTING.points.map((item) => (
+                                            <li key={item} className="flex gap-2.5 break-keep">
+                                                <span className="text-primary-dark">✓</span>
+                                                {item}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                    <a
+                                        href="#rsvp"
+                                        className="mt-2 self-start rounded bg-primary px-7 py-4 text-base font-semibold text-white hover:bg-primary-dark hover:text-white"
+                                    >
+                                        무료 참가신청하기
+                                    </a>
+                                </div>
+                                <div className="relative aspect-[4/3] overflow-hidden rounded bg-parchment">
+                                    <Image
+                                        src={DRESS_FITTING.main.image}
+                                        alt={DRESS_FITTING.main.alt}
+                                        fill
+                                        sizes="(max-width: 768px) 100vw, 600px"
+                                        className="object-cover"
+                                    />
+                                </div>
+                            </div>
+                            <div className="flex flex-col gap-4">
+                                <h3 className="m-0 text-center text-[17px] font-semibold break-keep">
+                                    피팅비 없이 현장에서 무료로 입어보세요!
+                                </h3>
+                                <ul className="m-0 grid list-none grid-cols-3 gap-2 p-0 sm:gap-3 md:grid-cols-6">
+                                    {DRESS_FITTING.gallery.map((d) => (
+                                        <li key={d.image} className="relative aspect-[5/8] overflow-hidden rounded-[2px] bg-parchment">
+                                            <Image
+                                                src={d.image}
+                                                alt={d.alt}
+                                                fill
+                                                sizes="(max-width: 768px) 33vw, 180px"
+                                                className="object-cover"
+                                            />
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
 
                     <BenefitsSection title="신랑 · 신부님만을 위한 프리미엄 혜택" />
 

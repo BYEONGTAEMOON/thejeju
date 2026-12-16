@@ -2,6 +2,7 @@
 import type { SiteContent } from '@/lib/site-content';
 
 export const NAV = [
+    { href: '#dress', label: '드레스' },
     { href: '#benefits', label: '혜택' },
     { href: '#gift', label: '사은품' },
     { href: '#hall', label: '웨딩홀' },
@@ -30,6 +31,22 @@ export const WHY = [
         desc: '박람회 현장까지 완벽한 규모로 준비했습니다.',
     },
 ];
+
+// "드레스 무료 피팅권": every bride who comes can try dresses on for free.
+const dress = (file: string, alt: string) => ({ image: `/assets/dress/${file}.jpg`, alt });
+export const DRESS_FITTING = {
+    lead: '제주웨딩박람회에 참가하신 모든 예신께 하이엔드 드레스 피팅을 무료로 드립니다.',
+    points: ['최신 국내외 하이엔드 드레스 직접 셀렉', '셀프촬영으로 추억 남기기', '피팅비 없이 현장에서 무료로'],
+    main: dress('fitting-main', '어깨를 감싸는 오프숄더 새틴 웨딩드레스'),
+    gallery: [
+        dress('dress-1', '초커 넥라인의 새틴 웨딩드레스'),
+        dress('dress-2', '비즈 장식 하이넥 웨딩드레스'),
+        dress('dress-3', '반짝이는 롱슬리브 볼가운 웨딩드레스'),
+        dress('dress-4', '레이스 장식 튜브톱 볼가운 웨딩드레스'),
+        dress('dress-5', '레이스 하이넥 롱슬리브 웨딩드레스'),
+        dress('dress-6', '크리스탈 장식 숏슬리브 웨딩드레스'),
+    ],
+};
 
 // Every visitor gets this. The photo is a transparent cut-out.
 export const VISIT_GIFT = {
