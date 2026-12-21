@@ -22,12 +22,12 @@ export const SITE_ALT_NAMES = ['제주 웨딩박람회', '제주도 웨딩박람
 // pubDate) until the admin saves something newer. Bump it when titles or copy change.
 export const SITE_PUBLISHED = '2026-12-09T00:00:00+09:00';
 
-// Brand card used as the share image: the venue photo with the fair's name.
+// Brand card used as the share image: the venue photo (제주 썬호텔) with the fair's name.
 export const DEFAULT_OG_IMAGE = {
-    url: '/og/jejuwedding.jpg',
+    url: '/og/jejuwedding-sun.jpg',
     width: 1200,
     height: 630,
-    alt: '제주 샬롬호텔에서 열리는 제주웨딩박람회 무료 참가신청 안내',
+    alt: '제주웨딩박람회 무료 참가신청 안내',
 };
 
 export const SITE_KEYWORDS = [
@@ -103,7 +103,7 @@ const ORGANIZATION = {
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
     name: SITE_NAME,
-    legalName: '(주)반하다컨설팅',
+    legalName: '더캐럿',
     alternateName: 'JEJU WEDDING FAIR',
     telephone: '+82-10-8827-0696',
     url: SITE_URL,

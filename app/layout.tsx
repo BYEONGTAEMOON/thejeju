@@ -1,9 +1,19 @@
 import { Analytics } from '@vercel/analytics/next';
 import type { Metadata, Viewport } from 'next';
+import { Cormorant_Garamond, Great_Vibes } from 'next/font/google';
 import { Suspense } from 'react';
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from '@/lib/seo';
 import { Tracking } from './_components/tracking';
 import './globals.css';
+
+// English accents only ("Jeju Wedding Fair", "DRESS LINE"); Korean text uses Pretendard.
+const script = Great_Vibes({ weight: '400', subsets: ['latin'], variable: '--font-great-vibes', display: 'swap' });
+const serif = Cormorant_Garamond({
+    weight: ['500', '600'],
+    subsets: ['latin'],
+    variable: '--font-cormorant',
+    display: 'swap',
+});
 
 // Defaults for every page; "/" overrides title, description and canonical URL
 // through pageMetadata() in lib/seo.ts.
@@ -23,11 +33,11 @@ export const metadata: Metadata = {
     },
 };
 
-export const viewport: Viewport = { themeColor: '#e0706f' };
+export const viewport: Viewport = { themeColor: '#2c352a' };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
     return (
-        <html lang="ko">
+        <html lang="ko" className={`${script.variable} ${serif.variable}`}>
             <head>
                 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="" />
                 {/* Dynamic subset: the browser downloads only the Hangul ranges a page uses

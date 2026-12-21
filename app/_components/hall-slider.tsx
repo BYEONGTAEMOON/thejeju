@@ -6,7 +6,7 @@ type Hall = { name: string; image: string };
 // halls twice and slides by -50%; rows alternate direction and pause on hover.
 const ROWS = 2;
 const MIN_HALF_WIDTH = 1200;
-const MIN_ITEM_WIDTH = 180;
+const MIN_ITEM_WIDTH = 200;
 const SECONDS_PER_ITEM = 4;
 
 export function HallSlider({ halls }: { halls: Hall[] }) {
@@ -39,15 +39,15 @@ export function HallSlider({ halls }: { halls: Hall[] }) {
                                         <li
                                             key={`${half}-${i}`}
                                             aria-hidden={hidden || undefined}
-                                            className="w-[180px] flex-none pr-3 sm:w-[220px] sm:pr-4"
+                                            className="w-[200px] flex-none pr-3 sm:w-[260px] sm:pr-4"
                                         >
                                             <figure className="m-0 flex flex-col border border-line bg-paper">
-                                                <div className="relative aspect-[5/6] overflow-hidden bg-parchment">
+                                                <div className="relative aspect-[4/3] overflow-hidden bg-parchment">
                                                     <Image
                                                         src={h.image}
                                                         alt={hidden ? '' : `제주 웨딩홀 ${h.name}`}
                                                         fill
-                                                        sizes="220px"
+                                                        sizes="260px"
                                                         className="object-cover"
                                                     />
                                                 </div>

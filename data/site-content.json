@@ -1,1 +1,62 @@
-{}
+{
+  "jeju:event": {
+    "brand": "제주웨딩박람회",
+    "eyebrow": "2027 최대혜택 웨딩박람회",
+    "titleLine1": "JEJU STYLING WEDDING FAIR",
+    "titleAccent": "제주",
+    "titleRest": "웨딩박람회",
+    "subtitle": "스드메부터 웨딩홀 · 허니문 · 예물 · 혼수까지,\n제주 결혼준비를 한자리에서 비교하고 혜택까지 챙기세요.",
+    "dateMain": "12.19 (토) – 12.20 (일)",
+    "dateSub": ""
+  },
+  "jeju:ticker": {
+    "enabled": true,
+    "entries": [
+      {
+        "name": "정O연",
+        "phone4": "2582",
+        "ago": "19분 전"
+      },
+      {
+        "name": "김O훈",
+        "phone4": "7710",
+        "ago": "7분 전"
+      },
+      {
+        "name": "이O서",
+        "phone4": "0943",
+        "ago": "3분 전"
+      },
+      {
+        "name": "박O민",
+        "phone4": "3318",
+        "ago": "방금 전"
+      },
+      {
+        "name": "황O나",
+        "phone4": "4227",
+        "ago": "55분 전"
+      },
+      {
+        "name": "송O민",
+        "phone4": "3178",
+        "ago": "47분 전"
+      },
+      {
+        "name": "류O우",
+        "phone4": "1422",
+        "ago": "29분 전"
+      },
+      {
+        "name": "김O건",
+        "phone4": "5611",
+        "ago": "20분 전"
+      },
+      {
+        "name": "임O나",
+        "phone4": "9705",
+        "ago": "6분 전"
+      }
+    ]
+  }
+}

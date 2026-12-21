@@ -1,28 +1,40 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Pretendard for all text. */
+  /* Pretendard for all Korean text; a script face for English accents ("Jeju Wedding Fair"). */
   --font-sans: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-script: var(--font-great-vibes), cursive;
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
 
-  /* Warm blush palette built around the brand coral (#E0706F). */
-  --color-cream: #fdf8f6;
-  --color-paper: #ffffff;
-  --color-sand: #f8ede9;
-  --color-parchment: #f2e1db;
-  --color-line: #eedfd9;
-  --color-taupe: #dcc4bc;
-  --color-ink: #2a2023;
-  --color-body: #4f4246;
-  --color-muted: #75666a;
-  --color-petal: #fbe5e2;
-  --color-petal-ink: #57211f;
-  --color-petal-body: #7a3a37;
-  --color-primary: #e0706f;
-  --color-primary-dark: #bd4c4b; /* text and hover on white: 4.6:1 */
-  --color-mauve: #9a5654;
-  --color-gold: #94644a;
-  --color-champagne: #ffe2c4;
-  --color-rose: #d0414b;
+  /* Two-colour palette: deep olive #2C352A and ivory #FAF7EF, with tints and shades of the olive. */
+  --color-cream: #faf7ef;
+  --color-paper: #fffefa;
+  --color-sand: #f2efe4;
+  --color-parchment: #e9e6d9;
+  --color-line: #e3e0d3;
+  --color-taupe: #cbcabb;
+  --color-ink: #2c352a;
+  --color-body: #4a5247;
+  --color-muted: #6b7166;
+  --color-petal: #eeebdd;
+  --color-petal-ink: #2c352a;
+  --color-petal-body: #465643;
+  --color-primary: #5e725a; /* text on ivory 4.9:1, ivory text on it 5.2:1 */
+  --color-primary-dark: #465643;
+  --color-wine: #2c352a;
+  --color-mauve: #546850;
+  --color-gold: #66735d;
+  --color-champagne: #e8e0c9; /* on #2c352a: 9.6:1 */
+  --color-rose: #465643;
+
+  /* 혼수혜택 cards: shades of the olive */
+  --color-jewelry: #5e725a;
+  --color-suit: #2c352a;
+  --color-hanbok: #465643;
+  --color-appliance: #2c352a;
+  --color-aesthetic: #5e725a;
+  --color-nail: #465643;
+  --color-scalp: #2c352a;
 
   --animate-ticker-in: ticker-in 0.5s ease;
   --animate-marquee: marquee 40s linear infinite;
@@ -69,6 +81,6 @@
   }
 
   input::placeholder {
-    color: #b9a9a4;
+    color: #9fa497;
   }
 }

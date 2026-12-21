@@ -57,7 +57,7 @@ function OptionGroup({
               role="radio"
               aria-checked={on}
               onClick={() => onSelect(o)}
-              className={`cursor-pointer rounded border py-3.5 text-[15px] font-semibold ${
+              className={`cursor-pointer rounded-xl border py-3.5 text-[15px] font-semibold ${
                 on ? "border-primary-dark bg-primary-dark text-white" : "border-taupe bg-white text-ink"
               }`}
             >
@@ -205,7 +205,7 @@ export function RsvpForm({
         <button
           type="button"
           onClick={reset}
-          className="mt-2 cursor-pointer rounded border border-taupe bg-transparent px-[22px] py-3 text-sm text-primary-dark"
+          className="mt-2 cursor-pointer rounded-full border border-taupe bg-transparent px-[22px] py-3 text-sm text-primary-dark"
         >
           다시 신청하기
         </button>
@@ -313,7 +313,7 @@ export function RsvpForm({
       <button
         type="submit"
         disabled={pending}
-        className="cursor-pointer rounded border-none bg-primary p-[18px] text-[17px] font-semibold text-white hover:bg-primary-dark disabled:cursor-wait disabled:opacity-70"
+        className="cursor-pointer rounded-full border-none bg-primary p-[18px] text-lg font-bold text-white hover:bg-primary-dark disabled:cursor-wait disabled:opacity-70"
       >
         {pending ? "신청 접수 중…" : "박람회 무료 참가신청"}
       </button>
